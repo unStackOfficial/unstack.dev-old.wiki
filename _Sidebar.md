@@ -1,0 +1,1 @@
+Get an immersive learning experience with the hands-on learning approach at unStack events. Learn about new technologies, and master patterns to navigate already existing ones, meet the technology experts and newbies from around Nigeria and beyond, connect with and exchange ideas with engineers from all over Nigeria.
