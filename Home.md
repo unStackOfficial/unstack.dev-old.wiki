@@ -1,1 +1,3 @@
-Welcome to the unstack.dev wiki!
+# The unStack approach
+
+**unStack** is a community of passionate developers, designers, and other technical talents. unStack is mostly focused on **hands-on technical workshops** and conferences around the web, mobile, and other emerging technologies. We'll be focusing on helping the audience gain an **in-depth understanding** of any chosen topic area, therefore the workshops and talks will be on specific frameworks and libraries with a far-reaching impact on the JavaScript ecosystem and beyond. ❤
